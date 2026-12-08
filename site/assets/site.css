@@ -632,3 +632,167 @@ figcaption b { display: block; font-size: var(--step-0); font-weight: 600; color
   .aertune { grid-template-columns: 1fr; }
   .aertune img { width: 150px; }
 }
+/* =========================================
+   ELORA — BLACK & WHITE THEME
+   ========================================= */
+
+:root {
+  color-scheme: dark;
+
+  --bg: #050505;
+  --bg-2: #101010;
+  --bg-3: #191919;
+
+  --line: rgb(255 255 255 / 0.10);
+  --line-2: rgb(255 255 255 / 0.20);
+
+  --ink: #ffffff;
+  --ink-2: #d0d0d0;
+  --ink-3: #999999;
+
+  --coral: #ffffff;
+  --coral-hover: #dddddd;
+  --coral-ink: #050505;
+  --coral-text: #ffffff;
+
+  --rose: #bdbdbd;
+  --violet: #999999;
+  --amber: #e0e0e0;
+
+  --glass: rgb(255 255 255 / 0.04);
+  --glass-2: rgb(255 255 255 / 0.09);
+
+  --c1: #bdbdbd;
+  --c2: #777777;
+  --c3: #333333;
+}
+
+/* Main background */
+html,
+body {
+  background: #050505 !important;
+  color: #ffffff;
+}
+
+/* Text */
+h1, h2, h3, h4, h5, h6,
+p, span, strong, b, label {
+  text-decoration-color: #ffffff;
+}
+
+/* Links */
+a {
+  color: #ffffff;
+}
+
+a:hover {
+  color: #cccccc;
+}
+
+/* Buttons */
+.btn-primary,
+.release-chip b,
+.rel .new {
+  background: #ffffff !important;
+  color: #050505 !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.btn-primary:hover,
+.btn-primary:active {
+  background: #dddddd !important;
+  color: #000000 !important;
+}
+
+/* Borders and cards */
+.card,
+.screen,
+.nav-in,
+.release-chip,
+.rail-btn {
+  border-color: rgb(255 255 255 / 0.14);
+}
+
+.card {
+  --tint: rgb(255 255 255 / 0.08) !important;
+}
+
+/* Accent text */
+.hero h1 em,
+.steps li::before,
+.prose a {
+  color: #ffffff !important;
+}
+
+/* Selection and focus */
+::selection {
+  background: #ffffff;
+  color: #000000;
+}
+
+:focus-visible {
+  outline-color: #ffffff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar-thumb {
+  background: #777777 !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffffff !important;
+}
+
+/* Player and preview */
+.np-fill,
+.np-round,
+.np-tabs span:first-child {
+  background-color: #ffffff;
+}
+
+/* Remove colored decorative effects */
+.open,
+.aertune {
+  --tint: rgb(255 255 255 / 0.10) !important;
+}
+
+.closing::after {
+  background:
+    radial-gradient(
+      46% 56% at 50% 50%,
+      rgb(255 255 255 / 0.05),
+      transparent 70%
+    ),
+    linear-gradient(
+      180deg,
+      var(--bg),
+      transparent 30%,
+      transparent 70%,
+      var(--bg)
+    ) !important;
+}
+
+/* Monochrome gradients */
+.hero-wall,
+.np-art,
+.np-sheen {
+  filter: grayscale(100%);
+}
+
+/* Footer */
+footer {
+  background: #050505;
+  color: #ffffff;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  body {
+    background: #050505 !important;
+  }
+
+  .nav-in {
+    background: rgb(10 10 10 / 95%);
+  }
+}
