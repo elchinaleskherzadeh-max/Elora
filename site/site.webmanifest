@@ -1,6 +1,6 @@
 {
-  "name": "NepTune",
-  "short_name": "NepTune",
+  "name": "Elora",
+  "short_name": "Elora",
   "description": "A free, open-source music player for Android.",
   "start_url": "./",
   "scope": "./",
