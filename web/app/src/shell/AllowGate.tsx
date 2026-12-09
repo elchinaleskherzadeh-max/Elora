@@ -228,16 +228,16 @@ function GateDialog(props: GateProps) {
         <p className="mt-1.5 type-body text-secondary text-pretty">
           {allDone
             ? 'The extension is connected and can reach your lyric providers and audio add-ons.'
-            : 'The NepTune extension does the work a web page isn’t allowed to: playback, sign-in, lyrics from most providers and lossless add-ons. Finish these steps to start listening.'}
+            : 'The Elora extension does the work a web page isn’t allowed to: playback, sign-in, lyrics from most providers and lossless add-ons. Finish these steps to start listening.'}
         </p>
 
         <ol className="mt-3 divide-y-[0.5px] divide-divider" aria-live="polite">
           <Step
             n={1}
-            title="Install the NepTune extension"
+            title="Install the Elora extension"
             detail={
               safari
-                ? 'Safari can’t run it. Open NepTune in Chrome, Edge, Brave or Firefox.'
+                ? 'Safari can’t run it. Open Elora in Chrome, Edge, Brave or Firefox.'
                 : props.refused
                   ? props.refused.code === 'protocol'
                     ? 'The installed extension is too old for this page. Download the new one below and install it over the old one.'
@@ -346,7 +346,7 @@ const noteClass =
 function ConnectingHint() {
   return createPortal(
     <div className={noteClass} role="status" data-extension-hint="connecting">
-      Connecting to the NepTune extension…
+      Connecting to the Elora extension…
     </div>,
     document.body,
   );
@@ -361,7 +361,7 @@ function NotResponding() {
   return createPortal(
     <div className={noteClass} role="alert" data-extension-hint="silent">
       <span className="min-w-0 flex-1 text-pretty">
-        <span className="type-callout-emphasized text-primary">The NepTune extension isn’t responding.</span> Reload it on your
+        <span className="type-callout-emphasized text-primary">The Elora extension isn’t responding.</span> Reload it on your
         browser’s extensions page, then reload this page. If you removed it,{' '}
         <a className="text-key transition-opacity hover:opacity-75" href={here.href} download>
           download it again
