@@ -15,7 +15,7 @@ function devExtensionId(): string {
 }
 
 export default defineConfig({
-  base: process.env.OPENTUNE_WEB_BASE || '/Elora/player/',
+  base: process.env.OPENTUNE_WEB_BASE || '/player/',
   plugins: [react(), tailwindcss()],
   define: {
     DEV_EXTENSION_ID: JSON.stringify(devExtensionId()),
