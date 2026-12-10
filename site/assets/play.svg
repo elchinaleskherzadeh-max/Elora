@@ -1,1 +1,35 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="white" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#bdbdbd"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="256" cy="256" r="145"
+          fill="none" stroke="#333333" stroke-width="2"/>
+
+  <path d="M256 91 A165 165 0 0 1 421 256"
+        fill="none" stroke="#ffffff" stroke-width="7"
+        stroke-linecap="round" filter="url(#glow)"/>
+
+  <path d="M256 421 A165 165 0 0 1 91 256"
+        fill="none" stroke="#ffffff" stroke-width="7"
+        stroke-linecap="round" filter="url(#glow)"/>
+
+  <path d="M220 170
+           Q220 151 238 162
+           L345 238
+           Q367 256 345 274
+           L238 350
+           Q220 361 220 342 Z"
+        fill="url(#white)" filter="url(#glow)"/>
+</svg>
