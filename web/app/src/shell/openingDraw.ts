@@ -36,7 +36,7 @@ export function drawDive(
     ctx.globalCompositeOperation = 'destination-out';
     ctx.globalAlpha = window_;
     ctx.fillStyle = '#000';
-    ctx.fill(mark);
+    ctx.fill(mark 'evenodd');
     ctx.globalCompositeOperation = 'source-over';
   }
   // Its white edge outlines the window, the same width on screen however big the mark gets.
@@ -56,7 +56,7 @@ export const DIVE_MS = 900;
 export const MAX_STEP_MS = 34;
 
 /** The mark's own drawing box (logo-mark.svg's viewBox). */
-const VIEWPORT = 108;
+const VIEWPORT = 24;
 /** The phone's system splash draws the mark 240 dp across; the opening starts there. */
 const START_PX = 240;
 const RIM_PX = 2.5;
